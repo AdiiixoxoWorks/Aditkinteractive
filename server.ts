@@ -51,7 +51,26 @@ const RANDOM_MONSTERS = [
 
 /** Mobs from the Threateningly Mobs mod. Only used when that mod is installed. */
 const THREATENINGLY_MOBS = [
-  "threateningly_mobs:abyss_fang","threateningly_mobs:armor_of_desert","threateningly_mobs:basalt_wyvern","threateningly_mobs:beast_horseshoe_crab","threateningly_mobs:blastrock","threateningly_mobs:cannon_crab","threateningly_mobs:castylosaurus","threateningly_mobs:cave_hunter","threateningly_mobs:copas","threateningly_mobs:corrupted_heroic_soul","threateningly_mobs:devourer","threateningly_mobs:dracoscorpius","threateningly_mobs:dungeon_guardian","threateningly_mobs:earthdrill","threateningly_mobs:earthloong","threateningly_mobs:elite_zombie_warrior","threateningly_mobs:executioner","threateningly_mobs:ferox_deathworm","threateningly_mobs:ferox_iceworm","threateningly_mobs:fire_lizard","threateningly_mobs:flamehorn","threateningly_mobs:flamelarva","threateningly_mobs:flamestorm","threateningly_mobs:forest_drake","threateningly_mobs:hydra","threateningly_mobs:ice_broodmother","threateningly_mobs:ice_weaver","threateningly_mobs:inferno","threateningly_mobs:lich","threateningly_mobs:lindworm","threateningly_mobs:mega_aphid","threateningly_mobs:megablastrock","threateningly_mobs:moon_priest","threateningly_mobs:nibbler","threateningly_mobs:plague_bird","threateningly_mobs:red_triplefish","threateningly_mobs:regalhart","threateningly_mobs:riptooth","threateningly_mobs:rock_cannon","threateningly_mobs:sandworm","threateningly_mobs:scorch_golem","threateningly_mobs:shadow_spider","threateningly_mobs:skeleton_predator","threateningly_mobs:solscarab_maximus","threateningly_mobs:steelboar","threateningly_mobs:terradragon","threateningly_mobs:tide_specter","threateningly_mobs:titan_rabbit","threateningly_mobs:undead_paladin",
+  "threateningly_mobs:nature_spirit",
+  "threateningly_mobs:earthloong",
+  "threateningly_mobs:lich",
+  "threateningly_mobs:steelboar",
+  "threateningly_mobs:flamehorn",
+  "threateningly_mobs:hydra",
+  "threateningly_mobs:abyss_fang",
+  "threateningly_mobs:inferno",
+  "threateningly_mobs:terradragon",
+  "threateningly_mobs:titan_rabbit",
+  "threateningly_mobs:devourer",
+  "threateningly_mobs:executioner",
+  "threateningly_mobs:dracoscorpius",
+  "threateningly_mobs:ferox_deathworm",
+  "threateningly_mobs:ice_broodmother",
+  "threateningly_mobs:shadow_spider",
+  "threateningly_mobs:undead_paladin",
+  "threateningly_mobs:scorch_golem",
+  "threateningly_mobs:earthdrill",
+  "threateningly_mobs:basalt_wyvern",
 ];
 
 /** Replaces {random_monster} and {random_threateningly} with a random mob from the matching list. */

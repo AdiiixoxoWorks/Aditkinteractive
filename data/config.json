@@ -18,15 +18,172 @@
   },
   "giftCommands": [
     {
-      "gift": "Friendship Necklace",
-      "command": "/execute at Adiiixoxo run summon cave_spider ~ ~ ~",
-      "player": "Adiiixoxo"
+      "gift": "Rose",
+      "command": "/execute at Adiiixoxo run summon zombie ~ ~ ~",
+      "player": "Adiiixoxo",
+      "count": 1
+    },
+    {
+      "gift": "TikTok",
+      "command": "/execute at Adiiixoxo run summon skeleton ~ ~ ~",
+      "player": "Adiiixoxo",
+      "count": 1
+    },
+    {
+      "gift": "GG",
+      "command": "/execute at Adiiixoxo run summon spider ~ ~ ~",
+      "player": "Adiiixoxo",
+      "count": 1
+    },
+    {
+      "gift": "Heart Me",
+      "command": "/execute at Adiiixoxo run summon creeper ~ ~ ~",
+      "player": "Adiiixoxo",
+      "count": 1
+    },
+    {
+      "gift": "Ice Cream Cone",
+      "command": "/execute at Adiiixoxo run summon husk ~ ~ ~",
+      "player": "Adiiixoxo",
+      "count": 1
+    },
+    {
+      "gift": "Finger Heart",
+      "command": "/execute at Adiiixoxo run summon zombie ~ ~ ~",
+      "player": "Adiiixoxo",
+      "count": 2
+    },
+    {
+      "gift": "Rosa",
+      "command": "/execute at Adiiixoxo run summon skeleton ~ ~ ~",
+      "player": "Adiiixoxo",
+      "count": 3
+    },
+    {
+      "gift": "Perfume",
+      "command": "/execute at Adiiixoxo run summon zombie ~ ~ ~",
+      "player": "Adiiixoxo",
+      "count": 5
+    },
+    {
+      "gift": "Doughnut",
+      "command": "/execute at Adiiixoxo run summon creeper ~ ~ ~",
+      "player": "Adiiixoxo",
+      "count": 5
+    },
+    {
+      "gift": "Paper Crane",
+      "command": "/execute at Adiiixoxo run summon ravager ~ ~ ~",
+      "player": "Adiiixoxo",
+      "count": 1
+    },
+    {
+      "gift": "Hand Heart",
+      "command": "/execute at Adiiixoxo run summon wither_skeleton ~ ~ ~",
+      "player": "Adiiixoxo",
+      "count": 1
+    },
+    {
+      "gift": "Confetti",
+      "command": "/execute at Adiiixoxo run summon evoker ~ ~ ~",
+      "player": "Adiiixoxo",
+      "count": 1
+    },
+    {
+      "gift": "Sunglasses",
+      "command": "/execute at Adiiixoxo run summon ravager ~ ~ ~\n/execute at Adiiixoxo run summon zombie ~ ~ ~\n/execute at Adiiixoxo run summon zombie ~ ~ ~",
+      "player": "Adiiixoxo",
+      "count": 1
+    },
+    {
+      "gift": "Love You",
+      "command": "/execute at Adiiixoxo run summon creeper ~ ~ ~\n/execute at Adiiixoxo run summon creeper ~ ~ ~\n/execute at Adiiixoxo run summon skeleton ~ ~ ~\n/execute at Adiiixoxo run summon skeleton ~ ~ ~",
+      "player": "Adiiixoxo",
+      "count": 1
+    },
+    {
+      "gift": "Corgi",
+      "command": "/execute at Adiiixoxo run summon warden ~ ~ ~",
+      "player": "Adiiixoxo",
+      "count": 1
+    },
+    {
+      "gift": "Boxing Gloves",
+      "command": "/execute at Adiiixoxo run summon ravager ~ ~ ~",
+      "player": "Adiiixoxo",
+      "count": 3
     },
     {
       "gift": "Money Gun",
-      "command": "/give Adiiixoxo minecraft:netherite_helmet[enchantments={protection:4,unbreaking:3,mending:1,respiration:3,aqua_affinity:1}] 1\n/give Adiiixoxo minecraft:netherite_chestplate[enchantments={protection:4,unbreaking:3,mending:1,thorns:3}] 1\n/give Adiiixoxo minecraft:netherite_leggings[enchantments={protection:4,unbreaking:3,mending:1,swift_sneak:3}] 1\n/give Adiiixoxo minecraft:netherite_boots[enchantments={protection:4,unbreaking:3,mending:1,feather_falling:4,depth_strider:3,soul_speed:3}] 1",
+      "command": "/execute at Adiiixoxo run summon {random_threateningly} ~ ~ ~",
       "player": "Adiiixoxo",
-      "label": "Full Armor"
+      "count": 1
+    },
+    {
+      "gift": "Swan",
+      "command": "/execute at Adiiixoxo run summon wither ~ ~ ~",
+      "player": "Adiiixoxo",
+      "count": 1
+    },
+    {
+      "gift": "Galaxy",
+      "command": "/execute at Adiiixoxo run summon ender_dragon ~ ~ ~",
+      "player": "Adiiixoxo",
+      "count": 1
+    },
+    {
+      "gift": "Fireworks",
+      "command": "/execute at Adiiixoxo run summon wither ~ ~ ~",
+      "player": "Adiiixoxo",
+      "count": 2
+    },
+    {
+      "gift": "Whale Diving",
+      "command": "/execute at Adiiixoxo run summon ender_dragon ~ ~ ~\n/execute at Adiiixoxo run summon warden ~ ~ ~",
+      "player": "Adiiixoxo",
+      "count": 1
+    },
+    {
+      "gift": "Private Jet",
+      "command": "/execute at Adiiixoxo run summon warden ~ ~ ~\n/execute at Adiiixoxo run summon warden ~ ~ ~\n/execute at Adiiixoxo run summon warden ~ ~ ~\n/execute at Adiiixoxo run summon wither ~ ~ ~",
+      "player": "Adiiixoxo",
+      "count": 1
+    },
+    {
+      "gift": "Unicorn Fantasy",
+      "command": "/execute at Adiiixoxo run summon {random_threateningly} ~ ~ ~",
+      "player": "Adiiixoxo",
+      "count": 5
+    },
+    {
+      "gift": "Interstellar",
+      "command": "/execute at Adiiixoxo run summon ender_dragon ~ ~ ~",
+      "player": "Adiiixoxo",
+      "count": 3
+    },
+    {
+      "gift": "Rosa Nebula",
+      "command": "/execute at Adiiixoxo run summon ender_dragon ~ ~ ~",
+      "player": "Adiiixoxo",
+      "count": 5
+    },
+    {
+      "gift": "TikTok Shuttle",
+      "command": "/execute at Adiiixoxo run summon {random_threateningly} ~ ~ ~",
+      "player": "Adiiixoxo",
+      "count": 10
+    },
+    {
+      "gift": "Lion",
+      "command": "/execute at Adiiixoxo run summon warden ~ ~ ~\n/execute at Adiiixoxo run summon warden ~ ~ ~\n/execute at Adiiixoxo run summon warden ~ ~ ~\n/execute at Adiiixoxo run summon warden ~ ~ ~\n/execute at Adiiixoxo run summon warden ~ ~ ~\n/execute at Adiiixoxo run summon warden ~ ~ ~\n/execute at Adiiixoxo run summon warden ~ ~ ~\n/execute at Adiiixoxo run summon warden ~ ~ ~\n/execute at Adiiixoxo run summon warden ~ ~ ~\n/execute at Adiiixoxo run summon warden ~ ~ ~\n/execute at Adiiixoxo run summon wither ~ ~ ~\n/execute at Adiiixoxo run summon wither ~ ~ ~\n/execute at Adiiixoxo run summon wither ~ ~ ~",
+      "player": "Adiiixoxo",
+      "count": 1
+    },
+    {
+      "gift": "TikTok Universe",
+      "command": "/execute at Adiiixoxo run summon ender_dragon ~ ~ ~\n/execute at Adiiixoxo run summon ender_dragon ~ ~ ~\n/execute at Adiiixoxo run summon ender_dragon ~ ~ ~\n/execute at Adiiixoxo run summon ender_dragon ~ ~ ~\n/execute at Adiiixoxo run summon ender_dragon ~ ~ ~\n/execute at Adiiixoxo run summon ender_dragon ~ ~ ~\n/execute at Adiiixoxo run summon ender_dragon ~ ~ ~\n/execute at Adiiixoxo run summon ender_dragon ~ ~ ~\n/execute at Adiiixoxo run summon ender_dragon ~ ~ ~\n/execute at Adiiixoxo run summon ender_dragon ~ ~ ~\n/execute at Adiiixoxo run summon {random_threateningly} ~ ~ ~\n/execute at Adiiixoxo run summon {random_threateningly} ~ ~ ~\n/execute at Adiiixoxo run summon {random_threateningly} ~ ~ ~\n/execute at Adiiixoxo run summon {random_threateningly} ~ ~ ~\n/execute at Adiiixoxo run summon {random_threateningly} ~ ~ ~\n/execute at Adiiixoxo run summon {random_threateningly} ~ ~ ~\n/execute at Adiiixoxo run summon {random_threateningly} ~ ~ ~\n/execute at Adiiixoxo run summon {random_threateningly} ~ ~ ~\n/execute at Adiiixoxo run summon {random_threateningly} ~ ~ ~\n/execute at Adiiixoxo run summon {random_threateningly} ~ ~ ~",
+      "player": "Adiiixoxo",
+      "count": 1
     }
   ],
   "overlay": {

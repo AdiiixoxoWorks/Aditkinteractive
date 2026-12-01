@@ -1,0 +1,38 @@
+{
+  "port": 8787,
+  "source": {
+    "type": "bridge",
+    "url": "ws://127.0.0.1:21213",
+    "bridgeCommand": ".venv/bin/python scripts/tiktok_bridge.py",
+    "handle": "@adiiixoxo5"
+  },
+  "minecraft": {
+    "enabled": true,
+    "type": "tikfinity",
+    "host": "127.0.0.1",
+    "port": 4567,
+    "password": "",
+    "key": "",
+    "path": "/command",
+    "player": "Adiiixoxo"
+  },
+  "giftCommands": [
+    {
+      "gift": "Friendship Necklace",
+      "command": "/execute at Adiiixoxo run summon cave_spider ~ ~ ~",
+      "player": "Adiiixoxo"
+    },
+    {
+      "gift": "Money Gun",
+      "command": "/give Adiiixoxo minecraft:netherite_helmet[enchantments={protection:4,unbreaking:3,mending:1,respiration:3,aqua_affinity:1}] 1\n/give Adiiixoxo minecraft:netherite_chestplate[enchantments={protection:4,unbreaking:3,mending:1,thorns:3}] 1\n/give Adiiixoxo minecraft:netherite_leggings[enchantments={protection:4,unbreaking:3,mending:1,swift_sneak:3}] 1\n/give Adiiixoxo minecraft:netherite_boots[enchantments={protection:4,unbreaking:3,mending:1,feather_falling:4,depth_strider:3,soul_speed:3}] 1",
+      "player": "Adiiixoxo",
+      "label": "Full Armor"
+    }
+  ],
+  "overlay": {
+    "tts": true,
+    "engine": "say",
+    "defaultDurationMs": 4000,
+    "title": "Imported Title"
+  }
+}

@@ -1,0 +1,6 @@
+.venv/
+.freebuff/
+node_modules/
+data/profiles/
+screenshot*.png
+.DS_Store

@@ -1,0 +1,15 @@
+{
+  "name": "adi-tiktok-interactives",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "TikTok LIVE events -> overlay alerts, TTS and Minecraft commands",
+  "scripts": {
+    "start": "bun server.ts",
+    "dev": "bun --watch server.ts",
+    "selftest": "bun scripts/selftest.ts"
+  },
+  "engines": {
+    "bun": ">=1.2.0"
+  }
+}

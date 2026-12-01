@@ -1,0 +1,268 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Adi Tiktok Interactives — TikTok LIVE → game</title>
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="brand">
+        <span class="spark"></span>
+        <div>
+          <strong>ADI TIKTOK INTERACTIVES</strong>
+          <small>TikTok LIVE events → overlay, TTS, Minecraft</small>
+        </div>
+      </div>
+      <div class="conn">
+        <span id="status" class="pill idle">idle</span>
+        <select id="sourceType" aria-label="Event source">
+          <option value="bridge">Python bridge (Mac/PC)</option>
+          <option value="tikfinity">TikFinity socket</option>
+          <option value="demo">Demo (idle)</option>
+        </select>
+        <input id="handle" placeholder="@yourhandle" spellcheck="false" aria-label="TikTok handle" />
+        <input id="sourceUrl" spellcheck="false" aria-label="TikFinity websocket URL" />
+        <button id="connectBtn" class="primary">Save &amp; connect</button>
+      </div>
+    </header>
+
+    <main>
+      <section id="stats" class="stats"></section>
+
+      <div class="grid">
+        <section class="panel span2">
+          <div class="panel-head">
+            <h2>Live feed</h2>
+            <button id="resetBtn" class="ghost small">Reset session</button>
+          </div>
+          <ul id="feed" class="feed"><li class="empty">Waiting for events…</li></ul>
+        </section>
+
+        <aside class="stack">
+          <section class="panel">
+            <h2>Top gifters</h2>
+            <ol id="topGifters" class="ranks"><li class="empty">No gifts yet</li></ol>
+          </section>
+          <section class="panel">
+            <h2>Top likers</h2>
+            <ol id="topLikers" class="ranks"><li class="empty">No likes yet</li></ol>
+          </section>
+          <section class="panel">
+            <h2>OBS overlay</h2>
+            <p class="hint">Add as a browser source, 1920×1080, transparent.</p>
+            <code id="overlayUrl" class="copybox"></code>
+            <button id="copyOverlay" class="ghost small">Copy URL</button>
+            <label class="hint engine">Spoken TTS
+              <select id="ttsEngine">
+                <option value="say">macOS say (this Mac)</option>
+                <option value="browser">In the overlay (browser)</option>
+              </select>
+            </label>
+          </section>
+          <section class="panel">
+            <h2>Profiles</h2>
+            <p class="hint">Save the whole setup (connections, player, gift commands and rules) and switch back anytime.</p>
+            <div class="row">
+              <input id="profileName" placeholder="profile name" spellcheck="false" aria-label="Profile name" />
+              <button id="saveProfileBtn" class="primary small" type="button">Save profile</button>
+            </div>
+            <div class="row">
+              <button id="exportProfileBtn" class="ghost small" type="button">Export to file</button>
+              <button id="importProfileBtn" class="ghost small" type="button">Import from file</button>
+              <input id="importProfileFile" type="file" accept="application/json,.json" hidden />
+            </div>
+            <ul id="profiles" class="ranks"><li class="empty">No profiles yet</li></ul>
+          </section>
+        </aside>
+      </div>
+
+      <section class="panel">
+        <div class="panel-head">
+          <h2>Rules</h2>
+          <div class="row">
+            <button id="editJsonBtn" class="ghost small">Edit JSON</button>
+            <button id="saveRulesBtn" class="primary small hidden">Save rules</button>
+          </div>
+        </div>
+        <p class="hint">
+          When an event matches, every action runs. Placeholders: <code>{user}</code> <code>{gift}</code>
+          <code>{count}</code> <code>{coins}</code> <code>{comment}</code> <code>{player}</code>
+        </p>
+        <div id="rules" class="rules"></div>
+        <textarea id="rulesJson" class="editor hidden" spellcheck="false" rows="18"></textarea>
+        <p id="rulesError" class="error hidden"></p>
+      </section>
+
+      <div class="grid two">
+        <section class="panel">
+          <h2>Simulate an event</h2>
+          <p class="hint">Fires the real pipeline — useful to test rules without going live.</p>
+          <form id="simForm" class="form">
+            <label>Event
+              <select name="kind">
+                <option value="gift">gift</option>
+                <option value="comment">comment</option>
+                <option value="like">like</option>
+                <option value="follow">follow</option>
+                <option value="share">share</option>
+                <option value="subscribe">subscribe</option>
+              </select>
+            </label>
+            <label>User <input name="user" value="testviewer" /></label>
+            <label>Gift
+              <select name="gift">
+                <option value="Rose">Rose</option>
+                <option value="TikTok">TikTok</option>
+                <option value="Finger Heart">Finger Heart</option>
+                <option value="Panda">Panda</option>
+                <option value="Rosa">Rosa</option>
+                <option value="Gold Boxing Gloves">Gold Boxing Gloves</option>
+                <option value="Friendship Necklace">Friendship Necklace</option>
+                <option value="Perfume">Perfume</option>
+                <option value="Doughnut">Doughnut</option>
+                <option value="Capybara">Capybara</option>
+                <option value="Paper Crane">Paper Crane</option>
+                <option value="Confetti">Confetti</option>
+                <option value="Hand Heart">Hand Heart</option>
+                <option value="Money Gun">Money Gun</option>
+                <option value="Galaxy">Galaxy</option>
+                <option value="Mermaid">Mermaid</option>
+                <option value="Leon the Kitten">Leon the Kitten</option>
+                <option value="Airplane">Airplane</option>
+                <option value="Planet">Planet</option>
+                <option value="Diamond Flight">Diamond Flight</option>
+                <option value="Lion">Lion</option>
+                <option value="TikTok Universe">TikTok Universe</option>
+              </select>
+            </label>
+            <div class="row">
+              <label>Count <input name="count" type="number" min="1" value="1" /></label>
+              <label>Coins / unit <input name="coins" type="number" min="0" value="1" /></label>
+            </div>
+            <label>Comment <input name="comment" value="!tts hello from chat" /></label>
+            <button class="primary" type="submit">Fire event</button>
+          </form>
+        </section>
+
+        <section class="panel">
+          <h2>Minecraft RCON</h2>
+          <p class="hint">
+            In <code>server.properties</code>: <code>enable-rcon=true</code>,
+            <code>rcon.port=25575</code>, <code>rcon.password=…</code>, then restart the server.
+          </p>
+          <form id="rconForm" class="form">
+            <label class="check"><input id="mcEnabled" type="checkbox" /> Send commands to Minecraft</label>
+            <label>Connection
+              <select id="mcType">
+                <option value="rcon">RCON (dedicated server)</option>
+                <option value="servertap">ServerTap / TikFiniTok (NeoForge singleplayer)</option>
+          <option value="tikfinity">TikFinity 2 mod (Fabric singleplayer, port 4567)</option>
+                <option value="http">HTTP command bridge (Fabric / other mod)</option>
+              </select>
+            </label>
+            <div class="row">
+              <label>Host <input id="mcHost" value="127.0.0.1" spellcheck="false" /></label>
+              <label>Port <input id="mcPort" type="number" value="25575" /></label>
+            </div>
+            <label id="mcPasswordRow">RCON password <input id="mcPassword" type="password" placeholder="leave empty to keep" /></label>
+            <label id="mcKeyRow" class="hidden">ServerTap key <input id="mcKey" type="password" placeholder="leave empty if none" /></label>
+            <label id="mcPathRow" class="hidden">Bridge path <input id="mcPath" spellcheck="false" value="/command" /></label>
+            <div class="row">
+              <label>Player (target)
+                <select id="mcPlayerSelect" aria-label="Target player">
+                  <option value="">— refresh to load —</option>
+                </select>
+              </label>
+              <input id="mcPlayer" placeholder="or type username" spellcheck="false" aria-label="Target player username" />
+              <button id="refreshPlayersBtn" class="ghost small" type="button">Refresh</button>
+            </div>
+            <p class="hint" id="mcTypeHint">
+              Singleplayer: install the <strong>TikFiniTok</strong> mod (NeoForge) into your world's mods folder, enable cheats, then connect to 127.0.0.1:4567. Commands run as you.
+            </p>
+            <button class="ghost" type="submit">Save connection</button>
+          </form>
+          <div class="row">
+            <input id="rconCmd" placeholder="say hello from chat" spellcheck="false" />
+            <button id="rconBtn" class="play" title="Run command (Enter)">▶</button>
+          </div>
+
+          <div class="tester">
+            <div class="row">
+              <button id="testConnBtn" class="ghost">Test connection</button>
+              <span id="rconStatus" class="pill idle">not tested</span>
+            </div>
+            <p class="hint">Sends <code>list</code> (or whatever is in the box) to verify the server and RCON password before you go live.</p>
+            <pre id="rconOutput" class="log small">No output yet.</pre>
+          </div>
+        </section>
+      </div>
+
+      <section class="panel">
+        <div class="panel-head">
+          <h2>Gift commands</h2>
+          <div class="row">
+            <button id="addGiftCmdBtn" class="ghost small">+ Add</button>
+            <button id="saveGiftCmdsBtn" class="primary small hidden">Save</button>
+          </div>
+        </div>
+        <p class="hint">
+          Map each gift to a Minecraft command. Runs automatically when that gift arrives.
+          Placeholders: <code>{user}</code> <code>{gift}</code> <code>{count}</code> <code>{coins}</code> <code>{player}</code>.
+          Use <code>*</code> (or leave blank) to match any gift. Example Rose: <code>/summon pig {user} {count}</code>
+        </p>
+        <div id="giftCmds" class="rules"></div>
+      </section>
+
+      <section class="panel">
+        <h2>Log</h2>
+        <pre id="log" class="log"></pre>
+      </section>
+    </main>
+
+    <dialog id="giftCmdDialog" class="modal">
+      <form id="giftCmdForm" class="form" method="dialog">
+        <h3>Add gift event</h3>
+        <label>GIFT
+          <select id="gcdGift"></select>
+        </label>
+        <label>OR CUSTOM GIFT NAME
+          <input id="gcdGiftCustom" type="text" placeholder="other gift (optional)" />
+        </label>
+        <label>ENTITY TO SUMMON / ITEM TO GIVE
+          <select id="gcdEntity"></select>
+        </label>
+        <label>OVERLAY LABEL (rename the gift overlay; optional)
+          <input id="gcdLabel" type="text" placeholder="auto from spawn (e.g. Spider Army)" />
+        </label>
+        <label class="check"><input id="gcdThreatMod" type="checkbox" /> Threateningly Mobs mod installed (show special mobs)</label>
+        <label>MY MINECRAFT USERNAME (target player)
+          <input id="gcdPlayer" type="text" placeholder="Adiiixoxo" />
+        </label>
+        <label>COUNT (how many to summon)
+          <input id="gcdCount" type="number" min="1" max="20" value="1" />
+        </label>
+        <label>COMMAND
+          <textarea id="gcdCommand" rows="4" placeholder="/execute at {player} run summon zombie ~ ~ ~"></textarea>
+        </label>
+        <p class="hint">
+          Placeholders: <code>{user}</code> <code>{gift}</code> <code>{count}</code> <code>{coins}</code> <code>{player}</code>.
+          Pick an entity to auto-fill the command, or type any command. Use <code>*</code> as the gift to match any gift.
+        </p>
+        <div class="row">
+          <button type="button" id="gcdTestBtn" class="ghost small">Test command</button>
+          <span id="gcdTestStatus" class="pill idle">not tested</span>
+        </div>
+        <pre id="gcdOutput" class="log small">No output yet.</pre>
+        <div class="row">
+          <button type="submit" id="gcdSaveBtn" class="primary">Save</button>
+          <button type="button" id="gcdCancelBtn" class="ghost">Cancel</button>
+        </div>
+      </form>
+    </dialog>
+
+    <div id="toast" class="toast hidden"></div>
+    <script src="/app.js"></script>
+  </body>
+</html>

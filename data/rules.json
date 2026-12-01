@@ -1,0 +1,74 @@
+[
+  {
+    "id": "rose-tnt",
+    "name": "Rose drops TNT",
+    "on": "gift",
+    "match": {
+      "giftName": "Rose"
+    },
+    "cooldownMs": 1500,
+    "actions": [
+      {
+        "type": "alert",
+        "text": "💥 {user} sent {count}× {gift} — TNT incoming!"
+      },
+      {
+        "type": "rcon",
+        "command": "execute at @p run summon minecraft:tnt ~ ~6 ~"
+      }
+    ],
+    "enabled": false
+  },
+  {
+    "id": "big-gift",
+    "name": "Big gift (100+ coins)",
+    "on": "gift",
+    "match": {
+      "minCoins": 100
+    },
+    "cooldownMs": 1000,
+    "actions": [
+      {
+        "type": "alert",
+        "text": "🔥 {user} dropped {gift} ({coins} coins)",
+        "accent": "#25f4ee"
+      },
+      {
+        "type": "tts",
+        "text": "Thank you {user} for {count} {gift}!"
+      }
+    ],
+    "enabled": false
+  },
+  {
+    "id": "follow-thanks",
+    "name": "Thank new followers",
+    "on": "follow",
+    "actions": [
+      {
+        "type": "alert",
+        "text": "💚 {user} just followed"
+      },
+      {
+        "type": "tts",
+        "text": "Thanks for the follow, {user}"
+      }
+    ]
+  },
+  {
+    "id": "tts-command",
+    "name": "Chat !tts reads the comment",
+    "on": "comment",
+    "match": {
+      "keyword": "!tts"
+    },
+    "cooldownMs": 3000,
+    "userCooldownMs": 30000,
+    "actions": [
+      {
+        "type": "tts",
+        "text": "{comment}"
+      }
+    ]
+  }
+]

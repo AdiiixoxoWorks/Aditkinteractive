@@ -196,6 +196,60 @@
       "command": "/execute at Adiiixoxo run summon witch ~ ~ ~",
       "player": "Adiiixoxo",
       "count": 10
+    },
+    {
+      "gift": "Friendship Necklace",
+      "command": "/execute at Adiiixoxo run summon cave_spider ~ ~ ~",
+      "player": "Adiiixoxo",
+      "count": 1
+    },
+    {
+      "gift": "Panda",
+      "command": "/execute at Adiiixoxo run summon panda ~ ~ ~",
+      "player": "Adiiixoxo",
+      "count": 1
+    },
+    {
+      "gift": "Capybara",
+      "command": "/execute at Adiiixoxo run summon rabbit ~ ~ ~",
+      "player": "Adiiixoxo",
+      "count": 1
+    },
+    {
+      "gift": "Mermaid",
+      "command": "/execute at Adiiixoxo run summon dolphin ~ ~ ~",
+      "player": "Adiiixoxo",
+      "count": 1
+    },
+    {
+      "gift": "Leon the Kitten",
+      "command": "/execute at Adiiixoxo run summon cat ~ ~ ~",
+      "player": "Adiiixoxo",
+      "count": 1
+    },
+    {
+      "gift": "Airplane",
+      "command": "/execute at Adiiixoxo run summon phantom ~ ~ ~",
+      "player": "Adiiixoxo",
+      "count": 1
+    },
+    {
+      "gift": "Planet",
+      "command": "/execute at Adiiixoxo run summon shulker ~ ~ ~",
+      "player": "Adiiixoxo",
+      "count": 1
+    },
+    {
+      "gift": "Diamond Flight",
+      "command": "/execute at Adiiixoxo run summon parrot ~ ~ ~",
+      "player": "Adiiixoxo",
+      "count": 1
+    },
+    {
+      "gift": "Gold Boxing Gloves",
+      "command": "/execute at Adiiixoxo run summon vindicator ~ ~ ~",
+      "player": "Adiiixoxo",
+      "count": 1
     }
   ],
   "overlay": {

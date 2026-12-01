@@ -29,6 +29,12 @@
     </header>
 
     <main>
+      <div class="tabs">
+        <button class="tab active" data-tab="events" type="button">Events</button>
+        <button class="tab" data-tab="setup" type="button">Setup</button>
+      </div>
+
+      <div id="tab-events">
       <section id="stats" class="stats"></section>
 
       <div class="grid">
@@ -78,6 +84,9 @@
         </aside>
       </div>
 
+      </div>
+
+      <div id="tab-setup" hidden>
       <section class="panel">
         <div class="panel-head">
           <h2>Rules</h2>
@@ -219,6 +228,7 @@
         <h2>Log</h2>
         <pre id="log" class="log"></pre>
       </section>
+      </div>
     </main>
 
     <dialog id="giftCmdDialog" class="modal">

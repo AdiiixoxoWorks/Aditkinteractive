@@ -1207,4 +1207,15 @@ async function boot() {
   connectSocket();
 }
 
+// Dashboard tabs
+document.querySelectorAll(".tab").forEach((btn) => {
+  btn.addEventListener("click", () => {
+    document.querySelectorAll(".tab").forEach((b) => b.classList.remove("active"));
+    btn.classList.add("active");
+    const name = btn.dataset.tab;
+    document.getElementById("tab-events").hidden = name !== "events";
+    document.getElementById("tab-setup").hidden = name !== "setup";
+  });
+});
+
 boot();

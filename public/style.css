@@ -619,3 +619,7 @@ dialog.modal .log.small {
   background: var(--panel-2);
   image-rendering: pixelated;
 }
+
+.tabs { display: flex; gap: 8px; margin-bottom: 16px; }
+.tab { padding: 8px 16px; border-radius: 10px; border: 1px solid rgba(255,255,255,0.12); background: rgba(8,9,13,0.6); color: #fff; cursor: pointer; font-weight: 600; }
+.tab.active { background: #fe2c55; border-color: #fe2c55; }

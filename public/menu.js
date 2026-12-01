@@ -112,11 +112,7 @@ function adapt(count) {
   menu.classList.remove("row", "col", "dense");
   if (forced === "vertical") { menu.classList.add("col"); return; }
   if (forced === "horizontal") { menu.classList.add("row"); return; }
-  if (count <= 4) { menu.classList.add("row"); return; }
-  if (count <= 8) { /* default grid */ return; }
-  menu.classList.add("dense");
-  // very many -> stack vertically to avoid horizontal overflow
-  if (count > 12) menu.classList.add("col");
+  if (count > 12) menu.classList.add("dense");
 }
 
 function render(state) {

@@ -53,12 +53,10 @@ const RANDOM_MONSTERS = [
 const THREATENINGLY_MOBS = [
   "threateningly_mobs:nature_spirit",
   "threateningly_mobs:earthloong",
-  "threateningly_mobs:lich",
   "threateningly_mobs:steelboar",
   "threateningly_mobs:flamehorn",
   "threateningly_mobs:hydra",
   "threateningly_mobs:abyss_fang",
-  "threateningly_mobs:inferno",
   "threateningly_mobs:terradragon",
   "threateningly_mobs:titan_rabbit",
   "threateningly_mobs:devourer",

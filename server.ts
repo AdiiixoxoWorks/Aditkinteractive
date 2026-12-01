@@ -865,7 +865,7 @@ async function handleApi(request: Request, url: URL) {
   }
 }
 
-const PAGES: Record<string, string> = { "/": "index.html", "/overlay": "overlay.html", "/menu": "menu.html" };
+const PAGES: Record<string, string> = { "/": "index.html", "/overlay": "overlay.html", "/timer": "overlay.html", "/giftoverlays": "overlay.html", "/menu": "menu.html" };
 
 async function serveStatic(pathname: string) {
   const relative = PAGES[pathname] ?? pathname.replace(/^\/+/, "");
@@ -906,7 +906,7 @@ const server = Bun.serve({
 });
 
 console.log(`\n  Adi Tiktok Interactives  →  http://127.0.0.1:${config.port}`);
-console.log(`  Overlay (OBS browser source)  →  http://127.0.0.1:${config.port}/overlay`);
+console.log(`  Overlay (OBS browser source)  →  http://127.0.0.1:${config.port}/overlay  (also /timer, /giftoverlays)`);
 console.log(`  Gift menu (OBS browser source)  →  http://127.0.0.1:${config.port}/menu\n`);
 
 connectSource();

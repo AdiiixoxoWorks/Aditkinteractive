@@ -37,7 +37,7 @@
     },
     {
       "gift": "Heart Me",
-      "command": "/execute at Adiiixoxo run summon creeper ~ ~ ~",
+      "command": "/execute at Adiiixoxo run summon ghast ~ ~ ~",
       "player": "Adiiixoxo",
       "count": 1
     },
@@ -61,7 +61,7 @@
     },
     {
       "gift": "Perfume",
-      "command": "/execute at Adiiixoxo run summon zombie ~ ~ ~",
+      "command": "/execute at Adiiixoxo run summon piglin_brute ~ ~ ~",
       "player": "Adiiixoxo",
       "count": 5
     },
@@ -184,6 +184,18 @@
       "command": "/execute at Adiiixoxo run summon ender_dragon ~ ~ ~\n/execute at Adiiixoxo run summon ender_dragon ~ ~ ~\n/execute at Adiiixoxo run summon ender_dragon ~ ~ ~\n/execute at Adiiixoxo run summon ender_dragon ~ ~ ~\n/execute at Adiiixoxo run summon ender_dragon ~ ~ ~\n/execute at Adiiixoxo run summon ender_dragon ~ ~ ~\n/execute at Adiiixoxo run summon ender_dragon ~ ~ ~\n/execute at Adiiixoxo run summon ender_dragon ~ ~ ~\n/execute at Adiiixoxo run summon ender_dragon ~ ~ ~\n/execute at Adiiixoxo run summon ender_dragon ~ ~ ~\n/execute at Adiiixoxo run summon {random_threateningly} ~ ~ ~\n/execute at Adiiixoxo run summon {random_threateningly} ~ ~ ~\n/execute at Adiiixoxo run summon {random_threateningly} ~ ~ ~\n/execute at Adiiixoxo run summon {random_threateningly} ~ ~ ~\n/execute at Adiiixoxo run summon {random_threateningly} ~ ~ ~\n/execute at Adiiixoxo run summon {random_threateningly} ~ ~ ~\n/execute at Adiiixoxo run summon {random_threateningly} ~ ~ ~\n/execute at Adiiixoxo run summon {random_threateningly} ~ ~ ~\n/execute at Adiiixoxo run summon {random_threateningly} ~ ~ ~\n/execute at Adiiixoxo run summon {random_threateningly} ~ ~ ~",
       "player": "Adiiixoxo",
       "count": 1
+    },
+    {
+      "gift": "Fire",
+      "command": "/execute at Adiiixoxo run summon creeper ~ ~ ~",
+      "player": "Adiiixoxo",
+      "count": 1
+    },
+    {
+      "gift": "Little Crown",
+      "command": "/execute at Adiiixoxo run summon witch ~ ~ ~",
+      "player": "Adiiixoxo",
+      "count": 10
     }
   ],
   "overlay": {

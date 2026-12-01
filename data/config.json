@@ -55,9 +55,9 @@
     },
     {
       "gift": "Rosa",
-      "command": "/execute at Adiiixoxo run summon skeleton ~ ~ ~",
+      "command": "/give Adiiixoxo minecraft:enchanted_golden_apple 1",
       "player": "Adiiixoxo",
-      "count": 3
+      "count": 10
     },
     {
       "gift": "Perfume",

@@ -49,9 +49,9 @@
     },
     {
       "gift": "Finger Heart",
-      "command": "/execute at Adiiixoxo run summon zombie ~ ~ ~",
+      "command": "/give Adiiixoxo minecraft:totem_of_undying 1",
       "player": "Adiiixoxo",
-      "count": 2
+      "count": 3
     },
     {
       "gift": "Rosa",

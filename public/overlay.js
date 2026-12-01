@@ -1,5 +1,6 @@
 const alertBox = document.getElementById("alert");
 const coinsBox = document.getElementById("coins");
+const timerBox = document.getElementById("timer");
 const topBox = document.getElementById("top");
 const dot = document.getElementById("dot");
 const conn = document.getElementById("conn");
@@ -7,6 +8,27 @@ const conn = document.getElementById("conn");
 const queue = [];
 let busy = false;
 let voiceReady = false;
+let timerSeconds = 0;
+let prevCoins = 0;
+let prevLikes = 0;
+
+function formatTime(sec) {
+  const s = Math.max(0, Math.floor(sec));
+  const m = Math.floor(s / 60);
+  const r = s % 60;
+  return `${String(m).padStart(2, "0")}:${String(r).padStart(2, "0")}`;
+}
+
+function renderTimer() {
+  timerBox.textContent = formatTime(timerSeconds);
+}
+
+setInterval(() => {
+  if (timerSeconds > 0) {
+    timerSeconds -= 1;
+    renderTimer();
+  }
+}, 1000);
 
 function format(value) {
   return new Intl.NumberFormat().format(value);
@@ -88,8 +110,24 @@ function connect() {
 
     if (payload.kind === "state") {
       const state = payload.state;
-      coinsBox.textContent = format(state.totals.coins);
+      const newCoins = Number(state.totals.coins) || 0;
+      const newLikes = Number(state.totals.likes) || 0;
+      if (newCoins < prevCoins || newLikes < prevLikes) {
+        // totals reset (or new session)
+        timerSeconds = 0;
+        prevCoins = newCoins;
+        prevLikes = newLikes;
+      } else {
+        const dCoins = newCoins - prevCoins;
+        const dLikes = newLikes - prevLikes;
+        timerSeconds += dCoins * 15 - dLikes * 1;
+        if (timerSeconds < 0) timerSeconds = 0;
+        prevCoins = newCoins;
+        prevLikes = newLikes;
+      }
+      coinsBox.textContent = format(newCoins);
       topBox.textContent = state.topGifters[0]?.user ?? "—";
+      renderTimer();
       const live = state.source.connected || state.config.source.type === "demo";
       dot.classList.toggle("live", live);
       conn.textContent = state.source.connected ? "live" : state.config.source.type === "demo" ? "demo" : "offline";

@@ -1215,6 +1215,7 @@ document.querySelectorAll(".tab").forEach((btn) => {
     const name = btn.dataset.tab;
     document.getElementById("tab-events").hidden = name !== "events";
     document.getElementById("tab-setup").hidden = name !== "setup";
+    document.getElementById("tab-gifts").hidden = name !== "gifts";
   });
 });
 

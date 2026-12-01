@@ -710,3 +710,92 @@ h1, h2 {
   border: 1px solid var(--line);
   border-radius: 10px;
 }
+
+/* ---- Refined Apple-web feel ---- */
+main {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 40px 32px 80px;
+}
+
+.topbar {
+  padding: 18px 32px;
+  gap: 24px;
+}
+
+.brand strong {
+  font-size: 17px;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+}
+
+.brand small {
+  font-size: 12px;
+  color: var(--muted);
+}
+
+.tabs {
+  gap: 12px;
+  margin-bottom: 32px;
+}
+
+.tab {
+  padding: 10px 22px;
+  font-size: 14px;
+  font-weight: 500;
+  border-radius: 999px;
+  transition: all 180ms ease;
+}
+
+.panel {
+  padding: 24px;
+  border-radius: 18px;
+  box-shadow:
+    0 1px 0 rgba(255, 255, 255, 0.06) inset,
+    0 20px 40px rgba(0, 0, 0, 0.3);
+}
+
+.panel-head {
+  margin-bottom: 16px;
+}
+
+h2 {
+  font-size: 17px;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  color: var(--text);
+}
+
+.stats {
+  gap: 16px;
+  margin-bottom: 32px;
+}
+
+.grid {
+  gap: 24px;
+}
+
+button.primary {
+  padding: 10px 20px;
+  border-radius: 999px;
+  font-size: 14px;
+  transition: transform 120ms ease, opacity 120ms ease;
+}
+
+button.primary:hover { opacity: 0.9; transform: translateY(-1px); }
+
+button.ghost {
+  padding: 8px 16px;
+  border-radius: 999px;
+  font-size: 13px;
+}
+
+input, select, textarea {
+  padding: 10px 14px;
+  font-size: 14px;
+  border-radius: 12px;
+}
+
+.conn {
+  gap: 12px;
+}

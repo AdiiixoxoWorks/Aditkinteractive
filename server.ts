@@ -51,17 +51,12 @@ const RANDOM_MONSTERS = [
 
 /** Mobs from the Threateningly Mobs mod. Only used when that mod is installed. */
 const THREATENINGLY_MOBS = [
-  "threateningly_mobs:nature_spirit",
-  "threateningly_mobs:earthloong",
   "threateningly_mobs:steelboar",
   "threateningly_mobs:hydra",
   "threateningly_mobs:abyss_fang",
-  "threateningly_mobs:terradragon",
-  "threateningly_mobs:titan_rabbit",
   "threateningly_mobs:devourer",
   "threateningly_mobs:executioner",
   "threateningly_mobs:dracoscorpius",
-  "threateningly_mobs:ice_broodmother",
   "threateningly_mobs:shadow_spider",
   "threateningly_mobs:undead_paladin",
   "threateningly_mobs:scorch_golem",

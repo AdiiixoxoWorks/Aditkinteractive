@@ -54,7 +54,6 @@ const THREATENINGLY_MOBS = [
   "threateningly_mobs:nature_spirit",
   "threateningly_mobs:earthloong",
   "threateningly_mobs:steelboar",
-  "threateningly_mobs:flamehorn",
   "threateningly_mobs:hydra",
   "threateningly_mobs:abyss_fang",
   "threateningly_mobs:terradragon",
@@ -62,12 +61,10 @@ const THREATENINGLY_MOBS = [
   "threateningly_mobs:devourer",
   "threateningly_mobs:executioner",
   "threateningly_mobs:dracoscorpius",
-  "threateningly_mobs:ferox_deathworm",
   "threateningly_mobs:ice_broodmother",
   "threateningly_mobs:shadow_spider",
   "threateningly_mobs:undead_paladin",
   "threateningly_mobs:scorch_golem",
-  "threateningly_mobs:earthdrill",
   "threateningly_mobs:basalt_wyvern",
 ];
 

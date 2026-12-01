@@ -623,3 +623,90 @@ dialog.modal .log.small {
 .tabs { display: flex; gap: 8px; margin-bottom: 16px; }
 .tab { padding: 8px 16px; border-radius: 10px; border: 1px solid rgba(255,255,255,0.12); background: rgba(8,9,13,0.6); color: #fff; cursor: pointer; font-weight: 600; }
 .tab.active { background: #fe2c55; border-color: #fe2c55; }
+
+/* ---- Apple-like (macOS) skin ---- */
+:root {
+  --bg: #1c1c1e;
+  --panel: rgba(44, 44, 46, 0.72);
+  --panel-2: rgba(58, 58, 60, 0.72);
+  --line: rgba(255, 255, 255, 0.10);
+  --text: #f5f5f7;
+  --muted: #98989d;
+  --red: #ff375f;
+  --cyan: #64d2ff;
+  --accent: #0a84ff;
+}
+
+body {
+  background: linear-gradient(180deg, #2c2c2e 0%, #1c1c1e 100%);
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Pro Display", "Helvetica Neue", sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+.topbar {
+  background: rgba(28, 28, 30, 0.72);
+  backdrop-filter: blur(20px) saturate(180%);
+  -webkit-backdrop-filter: blur(20px) saturate(180%);
+  border-bottom: 1px solid var(--line);
+}
+
+.panel {
+  background: var(--panel);
+  backdrop-filter: blur(20px) saturate(180%);
+  -webkit-backdrop-filter: blur(20px) saturate(180%);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25);
+}
+
+button.primary {
+  background: var(--accent);
+  border: none;
+  border-radius: 10px;
+  color: #fff;
+  font-weight: 600;
+}
+
+button.ghost {
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  color: var(--text);
+}
+
+input, select, textarea {
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  color: var(--text);
+}
+
+.tab {
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  color: var(--text);
+}
+.tab.active {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #fff;
+}
+
+h1, h2 {
+  text-transform: none;
+  letter-spacing: -0.01em;
+  font-weight: 600;
+  color: var(--text);
+  font-size: 15px;
+}
+
+.pill {
+  border-radius: 999px;
+}
+
+.copybox, .log {
+  background: rgba(0, 0, 0, 0.3);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+}

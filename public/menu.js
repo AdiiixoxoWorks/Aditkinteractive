@@ -108,18 +108,28 @@ function makeTile(gc) {
 const params = new URLSearchParams(location.search);
 const forced = params.get("layout"); // "vertical" | "horizontal" | "grid"
 
-function adapt(count) {
-  menu.classList.remove("row", "col", "dense");
-  if (forced === "vertical") { menu.classList.add("col"); return; }
-  if (forced === "horizontal") { menu.classList.add("row"); return; }
-  if (count > 12) menu.classList.add("dense");
-}
+
 
 function render(state) {
   const cmds = state?.config?.giftCommands ?? [];
-  menu.replaceChildren(...cmds.map(makeTile));
-  adapt(cmds.length);
-  status.textContent = cmds.length ? `${cmds.length} gift${cmds.length === 1 ? "" : "s"}` : "no gifts configured";
+  menu.replaceChildren();
+  if (!cmds.length) {
+    status.textContent = "no gifts configured";
+    return;
+  }
+  // Split into 3 rows (round-robin) and make each a continuously scrolling track
+  const rows = [[], [], []];
+  cmds.forEach((gc, i) => rows[i % 3].push(gc));
+  rows.forEach((rowCmds) => {
+    const track = document.createElement("div");
+    track.className = "track";
+    const first = rowCmds.map(makeTile);
+    const second = rowCmds.map(makeTile);
+    first.forEach((t) => track.append(t));
+    second.forEach((t) => track.append(t));
+    menu.append(track);
+  });
+  status.textContent = `${cmds.length} gift${cmds.length === 1 ? "" : "s"}`;
 }
 
 function connect() {
